@@ -1,152 +1,302 @@
 <div align="center">
 
-<img src="https://github.com/mrhimanshu0207/Assets/blob/main/gradient-banner.gif" width="100%" />
-
 <h1>
   <span style="font-size: 50px; font-weight: 900;">ANUBHAV SINGH</span>
 </h1>
-<p>Frontend Developer, CyberSecurity Explorer, AI & Ml Explorer</p>
+<img src="https://komarev.com/ghpvc/?username=UnknownHawkins&label=Profile%20Views&style=for-the-badge"/>
+<h3>
+  <p>Front-End Developer • AI Explorer • Cybersecurity Explorer</p>
+</h3>
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=UnknownHawkins&label=PROFILE+VISITORS&color=blue&style=flat-square" />
-
-<br><br>
-
-<a href="https://buymeacoffee.com/scared_abhiii" target="_blank">
-  <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" width="190" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Front+End+Developer;Learning+Next.js+%7C+React+%7C+TypeScript;Building+Scalable+Products;AI+Powered+Applications;Learning+Backend+Engineering;Always+Learning+Something+New" />
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/wave.svg" width="100%" />
+<img align="right" alt="Coding" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" />
+
+### ✨ About Me — *The Human Behind The Code*
+
+🎓 **Final Year Computer Science Engineering Student @ GLA University, Mathura**
+
+I'm passionate about building **production-ready full-stack applications** with modern architectures, beautiful user experiences, scalable backend systems, and AI-powered solutions.
+
+I enjoy turning ideas into software that is fast, reliable, and enjoyable to use.
+
+### Interests
+
+* ⚛️ React & Next.js
+* 🤖 AI Powered Applications
+* 🏗️ Software Architecture
+* 🗄️ Database Design
+* 🛡️ Cybersecurity
+* ☁️ Cloud & DevOps
+
+I strongly believe in
+
+> **Build → Break → Debug → Improve → Repeat**
+
+> *"I debug more than I code — which is exactly why my code works."* 😄
 
 ---
 
-## ✨ About Me — *The Human Behind The Code*
+## Current Mission
 
-<div align="center">
+### Hostel Management System (HMS)
 
-🌟 Pre-final Year **CSE Student @ GLA University, Mathura**  
-🎨 Building aesthetic & performant web experiences  
-🧠 Focused on **React, UI Engineering, Animations, Cybersecurity**  
-⚡ Learn by **build → break → debug → master**  
-🚀 Turning ideas into delightful interfaces  
+Building a production-ready hostel management platform featuring:
 
-</div>
+* 🔐 Role Based Authentication
+* 🤖 AI Complaint Analysis
+* 📊 Analytics Dashboard
+* 🐳 Docker Deployment
+* 🗄️ PostgreSQL + Prisma
+* ⚡ Redis Cache
+* 🌐 Real-time Management System
 
-> _“I debug more than I code — which is exactly why my code works.”_ 😄
+**Repository**
 
----
-
-## 🔥 Current Mission
-
-### 📚 **BookHub — Book Review App**  
-A beautifully crafted platform for exploring, reviewing, and managing books.
-
-🔗 **Repo:** https://github.com/UnknownHawkins/BOOK_REVIEW_APP  
-🔗 **Live:** https://book-review-app-8sur.onrender.com/
+https://github.com/UnknownHawkins/HOSTEL-MANAGEMENT-SYSTEM
 
 ---
 
-## 🌟 Projects Showcase
+## Projects Showcase
 
 <div align="center">
 
 <table>
+
 <tr>
-<td width="45%" align="center">
 
-### 👨‍💻 CodeBuddy  
-Find coding partners. Build teams. Collaborate smartly.  
-**Tech:** HTML5 • CSS3 • JavaScript  
+<td width="50%" align="center">
 
-[Live](https://codebuddy-eight.vercel.app/) • [Repo](https://github.com/UnknownHawkins/CODEBUDDY)
+### Hostel Management System
+
+Production-ready hostel management platform.
+
+**Highlights**
+
+✅ Student Portal
+✅ Warden Dashboard
+✅ Admin Dashboard
+✅ AI Complaint Analysis
+✅ Leave Management
+✅ Visitor Management
+✅ Docker Deployment
+
+**Tech**
+
+Next.js 15 • Express • TypeScript • Prisma • PostgreSQL • Redis • Docker
+
+<br>
+
+[Repo](https://github.com/UnknownHawkins/HOSTEL-MANAGEMENT-SYSTEM)
 
 </td>
 
-<td width="45%" align="center">
+<td width="50%" align="center">
 
-### 📚 BookHub  
-React-powered book discovery & review platform.  
-**Tech:** React.js • CSS3 • HTML5
+### BookHub
 
-[Live](https://book-review-app-8sur.onrender.com/) • [Repo](https://github.com/UnknownHawkins/BOOK_REVIEW_APP)
+Enterprise Digital Reading Platform
+
+**Highlights**
+
+✅ AI E-Book Generator
+✅ Google Books Integration
+✅ Clerk Authentication
+✅ Prisma ORM
+✅ PostgreSQL
+✅ Redis Cache
+✅ Turborepo Monorepo
+
+**Tech**
+
+Next.js • Express • TypeScript • PostgreSQL • Prisma • Redis • Clerk
+
+<br>
+
+[Live](https://bookreviewapp-blond.vercel.app/)
+
+
+[Repo](https://github.com/UnknownHawkins/BOOK_REVIEW_APP)
 
 </td>
+
 </tr>
 
 <tr>
-<td width="45%" align="center">
 
-### 🏫 Hostel Management System  
-Responsive interface for hostel operations.  
-**Tech:** HTML5 • CSS3 • JavaScript  
+<td width="50%" align="center">
 
-[Live](https://hostel-management-system-pearl.vercel.app/) • [Repo](https://github.com/UnknownHawkins/HOSTEL-MANAGEMENT-SYSTEM)
+###  Portfolio Website
+
+Production-ready developer portfolio.
+
+**Highlights**
+
+✅ Admin Dashboard
+✅ GitHub API
+✅ Dynamic SEO
+✅ PostgreSQL
+✅ Redis Cache
+✅ NextAuth
+
+**Tech**
+
+Next.js 15 • TypeScript • Prisma • PostgreSQL
+
+<br>
+
+[Live](https://my-portfolio-tct6.onrender.com/)
+
+
+[Repo](https://github.com/UnknownHawkins/MY_PORTFOLIO)
 
 </td>
 
-<td width="45%" align="center">
+<td width="50%" align="center">
 
-### 🤖 CareerPath-AI  
-AI-powered personalized career suggestions.  
-**Tech:** JavaScript • HTML5 • CSS3  
+### Women Safety Assistant
 
-[Live](https://careerpath-ai-neon.vercel.app/) • [Repo](https://github.com/UnknownHawkins/CAREERPATH-AI)
+Android emergency safety application.
+
+**Highlights**
+
+✅ SOS Alerts
+✅ Voice Commands
+✅ Live Location
+✅ Firebase
+✅ Emergency Calling
+
+**Tech**
+
+Kotlin • Java • Firebase
+
+<br>
+
+[Repo](https://github.com/UnknownHawkins/WOMEN_SAFETY_ASSISTANT)
 
 </td>
+
 </tr>
 
 <tr>
-<td width="45%" align="center">
 
-### 🧪 Life Ruination Protocol  
-Creative, experimental logic-art project.  
-**Tech:** JavaScript • HTML5 • CSS3  
+<td width="50%" align="center">
 
-[Live](https://life-ruination-protocol.vercel.app/) • [Repo](https://github.com/UnknownHawkins/LIFE_RUINATION_PROTOCOL)
+### CareerPath AI
+
+AI-powered career guidance platform.
+
+**Highlights**
+
+✅ Career Recommendations
+✅ Skill Gap Analysis
+✅ AI Learning Roadmap
+✅ Resume Guidance
+
+**Tech**
+
+JavaScript • Gemini AI • HTML • CSS
+
+<br>
+
+[Live](https://careerpath-ai-neon.vercel.app/)
+
+
+[Repo](https://github.com/UnknownHawkins/CAREERPATH-AI)
 
 </td>
 
-<td width="45%" align="center">
+<td width="50%" align="center">
 
-### 🌍 Portfolio  
-Clean, modern personal portfolio.  
-**Tech:** JavaScript • HTML5 • CSS3  
-[Live](https://UnknownHawkins.github.io/MY_PORTFOLIO/) • [Repo](https://github.com/UnknownHawkins/MY_PORTFOLIO)
+### CodeBuddy
+
+Find coding partners and collaborate.
+
+**Highlights**
+
+✅ Team Discovery
+✅ Responsive Design
+✅ Collaboration
+✅ Modern UI
+
+**Tech**
+
+HTML5 • CSS3 • JavaScript
+
+<br>
+
+[Live](https://codebuddy-eight.vercel.app/)
+
+
+[Repo](https://github.com/UnknownHawkins/CODEBUDDY)
 
 </td>
+
 </tr>
+
+<tr>
+
+<td colspan="2" align="center">
+
+### Life Ruination Protocol
+
+Creative experimental web application exploring interactive UI concepts and unique user experiences.
+
+**Tech**
+
+JavaScript • HTML5 • CSS3
+
+<br>
+
+[Live](https://life-ruination-protocol.vercel.app/)
+
+
+[Repo](https://github.com/UnknownHawkins/LIFE_RUINATION_PROTOCOL)
+
+</td>
+
+</tr>
+
 </table>
 
 </div>
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 
-- React Patterns (Context, Memo, Optimization)  
-- Tailwind UI Architecture  
-- Firebase Auth + Firestore  
-- Cybersecurity Fundamentals  
-- Open Source Collaboration
-- AI/ML Explorer  
-
----
-
-## 💬 Ask Me About
-
-⚛ HTML
-• 🟨 javaScript
-•     CSS3
-• 🎨 UI/UX 
-• 🔥 Firebase 
-• 🛡 Cybersecurity Basics  
+* ⚛️ Advanced Next.js Architecture
+* 🟦 TypeScript Design Patterns
+* 🐳 Docker & Containerization
+* ⚡ Redis Caching
+* 🏗️ System Design
+* ☁️ Cloud Deployment
+* 🤖 AI & LLM Integration
+* 🛡️ Cybersecurity Fundamentals
+* 🌍 Open Source Collaboration
 
 ---
 
-## 🌐 Connect With Me
+## Ask Me About
+
+⚛️ React
+
+• 🚀 Next.js
+• 🟦 TypeScript
+• 🔥 Express.js
+• 🗄️ PostgreSQL
+• 🧠 Prisma ORM
+• 🤖 AI Integration
+• 🐳 Docker
+• 🛡️ Cybersecurity
+• 🎨 UI/UX
+
+
+---
+
+## Connect With Me
 
 <div align="center">
 
@@ -162,37 +312,85 @@ Clean, modern personal portfolio.
 
 ---
 
-## 🧩 Skills & Tools
+## Skills & Tools
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=html,css,js,react,tailwind,firebase,nodejs,git,github,linux,python,java,c,mysql,mongodb,vscode,figma)
+### Frontend
+
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma)
+
+<br>
+
+### Backend & APIs
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,firebase)
+
+<br>
+
+### Database & ORM
+
+![Database](https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,redis)
+
+<br>
+
+### Programming Languages
+
+![Languages](https://skillicons.dev/icons?i=java,python,c)
+
+<br>
+
+### DevOps & Tools
+
+![Tools](https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman)
 
 </div>
 
 ---
 
-## 📈 Activity & Stats
+---
+
+## GitHub Activity & Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=UnknownHawkins&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=UnknownHawkins&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="175"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UnknownHawkins&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UnknownHawkins&layout=compact&theme=tokyonight&hide_border=true" height="175"/>
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=UnknownHawkins&theme=tokyonight&hide_border=true" />
+</div>
 
-<br><br>
+<br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=UnknownHawkins&theme=tokyo-night&hide_border=true" />
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=UnknownHawkins&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
+## Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=UnknownHawkins&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
 ---
 
-## 🐍 Contribution Snake
+## Daily Dev Quote
+
+<div align="center">
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)
+
+</div>
+
+---
+
+## Contribution Snake
 
 <div align="center">
 
@@ -202,9 +400,145 @@ Clean, modern personal portfolio.
 
 ---
 
+## Coding Profiles
+
 <div align="center">
 
-### ⭐ If this README impressed you — please ⭐ star my repositories  
-🔥 Your support motivates my next builds  
+<img src="https://leetcard.jacoblin.cool/UnknownHawkins?theme=dark&font=Roboto&ext=heatmap" width="700"/>
+
+</div>
+
+---
+
+## Support My Work
+
+<div align="center">
+
+<a href="https://buymeacoffee.com/scared_abhiii" target="_blank">
+
+<img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" width="200"/>
+
+</a>
+
+</div>
+
+---
+
+## Current Goals
+
+```text
+🚀 Master Full Stack Engineering
+🤖 Build AI Powered Products
+🏗 Learn System Design
+☁️ Explore Cloud & DevOps
+🛡 Strengthen Cybersecurity Skills
+🌍 Contribute to Open Source
+```
+
+---
+---
+
+## Featured Technologies
+
+<div align="center">
+
+| Frontend                     | Backend           | Database                              | DevOps                        | AI                                          |
+| ---------------------------- | ----------------- | ------------------------------------- | ----------------------------- | ------------------------------------------- |
+| React • Next.js • TypeScript | Node.js • Express | PostgreSQL • MongoDB • MySQL • Prisma | Docker • Git • GitHub • Linux | Google Gemini • DeepSeek • Google Books API |
+
+</div>
+
+---
+
+## Repository Highlights
+
+<div align="center">
+
+| Repository                       | Description                                                                                                                                         |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  **BookHub**                   | Enterprise Digital Reading Platform with AI-powered E-Book generation, Clerk authentication, Redis caching, PostgreSQL, and Turborepo architecture. |
+|  **HMS**                      | Hostel Management System featuring role-based dashboards, AI automation, Docker deployment, and PostgreSQL.                              |
+|  **Portfolio Platform**        | Full Stack portfolio with Admin Dashboard, GitHub API integration, Prisma ORM, Redis caching, and dynamic SEO.                               |
+|  **Women Safety Assistant** | Android emergency application with SOS alerts, live location sharing, and voice command integration.                                                |
+|  **CareerPath AI**             | AI-powered career guidance platform with personalized recommendations and learning roadmaps.                                                        |
+|  **CodeBuddy**              | Platform helping students discover coding partners and collaborate on projects.                                                                     |
+
+</div>
+
+---
+
+## 2026 Goals
+
+<div align="center">
+
+| 🎯 Goal                           | Status         |
+| --------------------------------- | -------------- |
+| 🚀 Build More Production Projects | 🔄 In Progress |
+| 🌍 Contribute to Open Source      | 🔄 In Progress |
+| 🏗 Master System Design           | 🔄 Learning    |
+| 🤖 Build AI Products              | 🔄 Ongoing     |
+| ☁️ Learn Cloud & DevOps           | 🔄 Ongoing     |
+| 💼 Secure Software Engineer Role  | 🎯 Target      |
+
+</div>
+
+---
+
+## Fun Facts
+
+```text
+ I enjoy turning ideas into production-ready software.
+
+ Debugging teaches me more than writing code.
+
+ Every project is an opportunity to learn something new.
+
+ AI is my productivity partner, not a replacement for engineering.
+
+ Most of my best ideas come late at night.
+```
+
+---
+
+## Developer Philosophy
+
+> **"Great software isn't built by writing more code. It's built by writing the right code."**
+
+I believe software engineering is about solving real-world problems with simplicity, scalability, and maintainability.
+
+Every project I build focuses on:
+
+* 🚀 Performance
+* 🎨 User Experience
+* 🔒 Security
+* 🏗 Scalability
+* 📈 Continuous Improvement
+
+---
+
+## Let's Collaborate
+
+I'm always interested in collaborating on:
+
+* 🌐 Full Stack Applications
+* 🤖 AI & Machine Learning Projects
+* ⚛️ React / Next.js Applications
+* 🔐 Cybersecurity Projects
+* 🏆 Hackathons
+* 🌍 Open Source Contributions
+
+If you have an exciting idea, feel free to reach out!
+
+---
+<div align="center">
+
+##  Thanks for Visiting!
+
+*"Code is more than syntax—it's solving real problems with creativity and consistency."*
+
+⭐ **If you enjoyed my projects, consider starring the repositories!**
+
+**Let's build something amazing together**
+
 
 </div>
